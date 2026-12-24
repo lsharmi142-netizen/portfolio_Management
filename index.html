@@ -1,20 +1,40 @@
+
 <!DOCTYPE html>
 <html>
 <head>
     <title>Portfolio Management</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.Css">
 </head>
+
 <body>
+
     <h1>Portfolio Management</h1>
-    <h2>Available Balance: ₹50000</h2>
+
+    <h2 id="balance">₹50000</h2>
 
     <h3>Stock Details</h3>
+
     <p>TCS - ₹3200</p>
+    <p>My TCS Stocks: <span id="tcsHolding">0</span></p>
+
     <p>Infosys - ₹1550</p>
+    <p>My Infosys Stocks: <span id="infosysHolding">0</span></p>
 
     <h3>Buy / Sell Stocks</h3>
-    <input type="number" placeholder="Enter Quantity">
-    <button>Buy</button>
-    <button>Sell</button>
+
+    <select id="stock">
+        <option value="TCS">TCS - ₹3200</option>
+        <option value="Infosys">Infosys - ₹1550</option>
+    </select>
+
+    <input type="number" id="quantity"
+    placeholder="Enter Quantity" min="1">
+
+    <button onclick="buyStock()">Buy</button>
+    <button onclick="sellStock()">Sell</button>
+
+    <script src="Script.js"></script>
+
 </body>
 </html>
